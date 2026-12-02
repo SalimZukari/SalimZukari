@@ -19,7 +19,7 @@ SQL, Microsoft Report Builder and Power BI for colleagues who aren't technical.
 
 - [IMDB-Copy](https://github.com/SalimZukari/IMDB-Copy): movie database web app with React, Flask and PostgreSQL. [Live demo](https://imdb-copy.onrender.com)
 - [stock-return-prediction](https://github.com/SalimZukari/stock-return-prediction): predicting weekly stock returns with scikit-learn and testing the result honestly
-- [deep-learning-ku](https://github.com/SalimZukari/deep-learning-ku): autoencoders, VAEs, BERT fine-tuning and diffusion-style generative models in PyTorch
+- [deep-learning-ku](https://github.com/SalimZukari/deep-learning-ku): autoencoders, VAEs, BERT fine-tuning and ODE/SDE generative models in PyTorch
 - [todo-app-dotnet-react](https://github.com/SalimZukari/todo-app-dotnet-react): REST API in C# with ASP.NET Core and a React frontend
 
 ### Contact
