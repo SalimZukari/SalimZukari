@@ -61,6 +61,8 @@ A movie database web app with the 2,000 most-voted movies on TMDB. Browse and se
 and with an account rate movies, keep a watchlist and save favourite actors. JWT login, a REST API that
 only lets you see your own data, and one Docker image with nginx in front.
 
+<p align="center"><img src="imdb-copy.png" width="85%" alt="IMDB-Copy movie list" /></p>
+
 <p align="center">
   <a href="https://imdb-copy.onrender.com"><img src="https://img.shields.io/badge/OPEN%20THE%20LIVE%20DEMO-IN%20YOUR%20BROWSER-F5C518?style=for-the-badge&logo=imdb&logoColor=black" alt="Open the live demo" /></a><br>
   <sub>Free hosting, so the first load can take up to a minute</sub>
@@ -99,6 +101,8 @@ X-rays with Segment Anything, and ODE/SDE generative models, all in PyTorch.
 
 Our group's weekly data stories for Social Graphs and Interactions at DTU: network analysis and NLP on
 the Marvel Wikipedia character network, as an interactive site.
+
+<p align="center"><img src="social-graphs-site.png" width="85%" alt="Social Graphs group site, week hub" /></p>
 
 <p align="center">
   <a href="https://salimzukari.github.io/"><img src="https://img.shields.io/badge/VISIT%20THE%20SITE-GITHUB%20PAGES-22D3EE?style=for-the-badge&logo=githubpages&logoColor=white" alt="Visit the site" /></a>
